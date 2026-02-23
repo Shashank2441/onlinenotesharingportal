@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Online Notes Portal</title>
+<link rel="stylesheet" href="front.css">
+<script src="register.js" defer></script>
+</head>
+<body>
+
+<header>Online Notes Sharing Portal</header>
+
+<div class="container">
+
+
+<hr>
+
+<center><h2>Register</h2></center>
+<input type="text" id="regName" placeholder="Full Name">
+<input type="email" id="regEmail" placeholder="Email">
+<input type="password" id="regPassword" placeholder="Password">
+<select id="regRole">
+    <option value="">Select Role</option>
+    <option>Student</option>
+    <option>Teacher</option>
+</select>
+<button class="submit-btn" onclick="register()">Register</button>
+<center><h5>already have an account?</h5></center>
+<center><button class="submit-btn" onclick="login()">Login</button></center>
+
+</div>
+
+</body>
+</html>
